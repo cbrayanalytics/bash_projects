@@ -1,0 +1,21 @@
+25/12/06 19:03:06 | SKIPPED | ./test/My Document (Final Version$).pdf -> myDocumentFinalVersion.pdf
+25/12/06 19:03:07 | SKIPPED | ./test/Test File 123.txt -> testFile123.txt
+25/12/06 19:07:08 | PREVIEW | ./test/My Document (Final Version$).pdf -> mydocumentfinalversion.pdf
+25/12/06 19:07:08 | PREVIEW | ./test/Test File 123.txt -> testfile123.txt
+25/12/06 19:09:05 | PREVIEW | ./test/My Document (Final Version$).pdf -> mydocumentfinalversion.pdf
+25/12/06 19:09:05 | PREVIEW | ./test/Test File 123.txt -> testfile123.txt
+25/12/06 19:35:15 | PREVIEW | test/My Document (Final Version$).pdf -> my_document_final_version.pdf
+25/12/06 19:35:15 | PREVIEW | test/sanitize_log_2025-12-06.log -> sanitize_log_20251206.log
+25/12/06 19:35:15 | PREVIEW | test/Test File 123.txt -> test_file_123.txt
+25/12/06 19:36:14 | PREVIEW | test/My Document (Final Version$).pdf -> my_document_final_version.pdf
+25/12/06 19:36:14 | PREVIEW | test/sanitize_log_2025-12-06.log -> sanitize_log_20251206.log
+25/12/06 19:36:14 | PREVIEW | test/Test File 123.txt -> test_file_123.txt
+25/12/06 19:36:35 | PREVIEW | test/My Document (Final Version$).pdf -> my_document_final_version.pdf
+25/12/06 19:36:35 | PREVIEW | test/sanitize_log_2025-12-06.log -> sanitize_log_20251206.log
+25/12/06 19:36:35 | PREVIEW | test/Test File 123.txt -> test_file_123.txt
+25/12/06 19:37:43 | RENAMED | test/My Document (Final Version$).pdf -> test/my_document_final_version.pdf
+25/12/06 19:37:44 | RENAMED | test/sanitize_log_2025-12-06.log -> test/sanitize_log_20251206.log
+25/12/06 19:37:48 | RENAMED | test/Test File 123.txt -> test/test_file_123.txt
+25/12/06 19:44:37 | RENAMED | test/my_document_final_version.pdf -> test/my_document_final_version_1.pdf
+25/12/06 19:44:40 | SKIPPED | test/sanitize_log_20251206.log -> sanitize_log_20251206_1.log
+25/12/06 19:44:43 | RENAMED | test/test_file_123.txt -> test/test_file_123_1.txt
